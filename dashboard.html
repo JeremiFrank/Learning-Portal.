@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Portal Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h2 { margin-top: 40px; }
+    .course-card { border: 1px solid #ccc; padding: 15px; margin: 10px 0; border-radius: 8px; background: #f9f9f9; }
+    button { margin: 5px; padding: 8px 12px; cursor: pointer; border-radius: 5px; border: none; background: #4CAF50; color: white; }
+    button:hover { background: #45a049; }
+    #quiz-container, #discussion-form, #materials-list { display: none; margin-top: 20px; }
+    #quiz-options button { display: block; }
+    #quiz-result { white-space: pre-line; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Dashboard</h1>
+
+  <section class="main-section">
+  <h2>📚 Your Enrolled Courses</h2>
+  <p id="no-enroll-text">You have not enrolled in any courses yet.</p>
+  <div id="dashboard-courses" class="courses-grid">
+    <!-- Course cards will appear here dynamically -->
+  </div>
+</section>
+
+<!-- Optional: Container for learning materials -->
+<section class="main-section">
+  <h2>📖 Learning Materials</h2>
+  <p id="no-material-text">Select a course to view materials.</p>
+  <div id="materials-list" class="courses-grid"></div>
+</section>
+
+<!-- Optional: Container for discussion -->
+<section class="main-section">
+  <h2>💬 Discussions</h2>
+  <p id="no-discussion-text">Select a course to view discussions.</p>
+  <div id="discussion-list"></div>
+  <form id="discussion-form" onsubmit="event.preventDefault(); postComment();" style="display:none;">
+    <input type="text" id="discussion-input" placeholder="Enter your comment">
+    <button type="submit">Post</button>
+  </form>
+</section>
+
+  <!-- Quiz -->
+  <h2 id="quiz-title"></h2>
+  <div id="quiz-container">
+    <p id="quiz-question"></p>
+    <div id="quiz-options"></div>
+  </div>
+  <pre id="quiz-result"></pre>
+
+  <script src="main.js"></script>
+</body>
+
+<script src="assets/js/main.js"></script>
+<script>
+  // Populate dashboard on page load
+  document.addEventListener('DOMContentLoaded', updateDashboard);
+</script>
+
+</html>

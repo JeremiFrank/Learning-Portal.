@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Learning Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>📚 Learning Portal</h1>
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="courses.html">📖 Courses</a>
+    <a href="quizzes.html">📝 Quizzes</a>
+    <a href="tutorials.html">🎥 Tutorials</a>
+    <a href="contact.html">📧 Contact</a>
+    <a href="login.html" class="active">🔑 Login</a>
+    <a href="register.html">Register</a>
+  </nav>
+</header>
+
+<section class="main-section">
+  <div class="login-container">
+    <h2>🔑 Login to LearningPortal</h2>
+    <form onsubmit="loginUser(event)">
+      <input type="email" placeholder="Enter your email" required id="login-email">
+      <input type="password" placeholder="Enter your password" required id="login-password">
+      <button type="submit">Login</button>
+    </form>
+    <p>Don't have an account? <a href="register.html">Register here</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Learning Portal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

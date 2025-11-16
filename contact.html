@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Learning Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📚 Learning Portal</h1>
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="courses.html">📖 Courses</a>
+    <a href="quizzes.html">📝 Quizzes</a>
+    <a href="tutorials.html">🎥 Tutorials</a>
+    <a href="contact.html" class="active">📧 Contact</a>
+    <a href="login.html">🔑 Login</a>
+    <a href="register.html">Register</a>
+  </nav>
+</header>
+
+<section class="main-section">
+  <h2>📧 Contact Us</h2>
+  <form id="contact-form" onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="4" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Learning Portal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

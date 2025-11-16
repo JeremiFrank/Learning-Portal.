@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses - Learning Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="courses">
+
+<header>
+  <h1>📚 Learning Portal</h1>
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="courses.html" class="active">📖 Courses</a>
+    <a href="quizzes.html">📝 Quizzes</a>
+    <a href="tutorials.html">🎥 Tutorials</a>
+    <a href="contact.html">📧 Contact</a>
+    <a href="login.html">🔑 Login</a>
+    <a href="register.html">Register</a>
+  </nav>
+</header>
+
+<section class="main-section">
+  <h2>📖 Available Courses</h2>
+  <div class="courses-grid">
+
+    <!-- Machine Learning Basics -->
+    <div class="course-card">
+      <h3>Machine Learning Basics</h3>
+      <p>Introduction to machine learning algorithms and data processing.</p>
+      <ul>
+        <li>📌 Supervised Learning</li>
+        <li>📌 Unsupervised Learning</li>
+        <li>📌 Regression & Classification</li>
+        <li>📌 Model Evaluation Techniques</li>
+      </ul>
+      <button onclick="enrollCourse('Machine Learning Basics')">Enroll</button>
+    </div>
+
+    <!-- Database Systems -->
+    <div class="course-card">
+      <h3>Database Systems</h3>
+      <p>Learn SQL, relational models, and database design principles.</p>
+      <ul>
+        <li>📌 Relational Database Concepts</li>
+        <li>📌 SQL Queries (SELECT, JOIN, GROUP BY)</li>
+        <li>📌 Normalization & Schema Design</li>
+        <li>📌 Indexing and Optimization</li>
+      </ul>
+      <button onclick="enrollCourse('Database Systems')">Enroll</button>
+    </div>
+
+    <!-- Web Development -->
+    <div class="course-card">
+      <h3>Web Development</h3>
+      <p>Build modern websites using HTML, CSS, and JavaScript.</p>
+      <ul>
+        <li>📌 HTML Structure & Tags</li>
+        <li>📌 CSS Styling & Layout</li>
+        <li>📌 JavaScript Basics</li>
+        <li>📌 Responsive Web Design</li>
+      </ul>
+      <button onclick="enrollCourse('Web Development')">Enroll</button>
+    </div>
+
+    <!-- Data Structures -->
+    <div class="course-card">
+      <h3>Data Structures</h3>
+      <p>Understand how data is stored and manipulated efficiently.</p>
+      <ul>
+        <li>📌 Arrays & Linked Lists</li>
+        <li>📌 Stacks & Queues</li>
+        <li>📌 Trees & Graphs</li>
+        <li>📌 Sorting & Searching Algorithms</li>
+      </ul>
+      <button onclick="enrollCourse('Data Structures')">Enroll</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Learning Portal. All Rights Reserved.</p>
+</footer>
+
+</body>
+<script src="assets/js/main.js"></script>
+
+</html>
